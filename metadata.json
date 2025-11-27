@@ -1,0 +1,5 @@
+{
+  "name": "AutoQA Agent",
+  "description": "An autonomous QA agent that ingests project documentation and HTML to generate comprehensive test cases and executable Selenium scripts.",
+  "requestFramePermissions": []
+}
